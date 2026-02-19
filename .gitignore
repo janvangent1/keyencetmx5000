@@ -1,0 +1,9 @@
+keyence_debug.log
+venv/
+__pycache__/
+*.pyc
+config.json
+dist/
+build/
+*.spec
+data/*.xlsx
